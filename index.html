@@ -72,7 +72,7 @@
         <img src="./giveaway-icon.png" onerror="this.onerror=null;this.src='./logo.png';" alt="Archie" class="w-11 h-11 rounded-2xl border border-[#F5C2D7] bg-white object-contain p-1" />
         <div>
           <h1 class="text-base sm:text-lg font-black text-[#4A2036] tracking-tight">🎁 Archie'pelago Giveaway Studio</h1>
-          <p class="text-[11px] font-bold text-[#7A4961]">Dedicated Admin • 5 Mode Terpilih (#1 Classic Spin, #2 Tiered Podium, #6 Mystery Box, #7 Scratch Card, #14 Slot 1–100)</p>
+          <p class="text-[11px] font-bold text-[#7A4961]">Dedicated Admin • Kelola Event, Validasi Peserta &amp; Undian Live</p>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-2">
@@ -199,20 +199,18 @@
             <input id="fPrizeValue" type="number" min="0" value="0" placeholder="0 = bebas" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F5C2D7] text-xs font-bold" />
           </div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <div>
             <label class="text-[10.5px] font-black">Label Hadiah Tampil di Web</label>
             <input id="fPrizeLabel" type="text" placeholder="cth: Free 1 Bulan Netflix / Voucher Rp 15.000" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F5C2D7] text-xs font-bold" />
           </div>
           <div>
-            <label class="text-[10.5px] font-black">Min. Belanja (Rp)</label>
+            <label class="text-[10.5px] font-black">Min. Belanja (Rp, 0 = tanpa batas)</label>
             <input id="fMinSpend" type="number" min="0" value="0" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F5C2D7] text-xs font-bold" />
           </div>
-          <div>
-            <label class="text-[10.5px] font-black">Link Web Customer (untuk tombol klaim)</label>
-            <input id="fCustUrl" type="text" placeholder="URL Web Customer (opsional)" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-white border border-[#F5C2D7] text-xs font-bold" />
-          </div>
+          <input id="fCustUrl" type="hidden" value="" />
         </div>
+        <p class="text-[10px] font-bold text-[#7A4961]">💡 Jika Produk, Durasi &amp; Min. Belanja dikosongkan/0 (berlaku semua app), kategori <b>🎁 Giveaway</b> otomatis tidak muncul di Web Customer. Jika ada ketentuan, hanya paket yang memenuhi syarat yang tampil di kategori <b>🎁 Giveaway</b>.</p>
       </div>
 
       <div id="cfgTieredBox" class="hidden rounded-2xl bg-[#FFF9F2] border border-amber-300 p-3.5 space-y-2">
